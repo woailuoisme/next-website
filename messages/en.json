@@ -1,0 +1,26 @@
+{
+  "common": {
+    "orderNow": "Order Now",
+    "viewStory": "Our Story",
+    "support": "Support Center",
+    "supportChannel": "WeChat Customer Service",
+    "avgResponse": "< 2 min response time",
+    "stillNeedHelp": "Still need help?",
+    "supportNote": "If you encounter any issues during pickup, scan the customer service code. We are here to help."
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "story": "Story",
+    "faq": "FAQ",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Smart Dining, Fresh & Ready",
+    "description": "Auto-microwave heating. Enjoy premium meals in 60 seconds.",
+    "processTitle": "How it works",
+    "processDesc": "Three simple steps to your hot meal.",
+    "featuredTitle": "Daily Specials",
+    "featuredDesc": "Chef-selected ingredients, delivered fresh daily."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "common": {
+    "orderNow": "立刻点餐",
+    "viewStory": "了解品牌",
+    "support": "帮助中心",
+    "supportChannel": "微信小程序在线客服",
+    "avgResponse": "平均响应时间 < 2分钟",
+    "stillNeedHelp": "仍有疑问？",
+    "supportNote": "如果您在取餐过程中遇到任何故障，请随时扫码联系在线客服，我们将竭诚为您服务。"
+  },
+  "nav": {
+    "home": "首页",
+    "menu": "菜单",
+    "story": "关于我们",
+    "faq": "常见问题",
+    "admin": "管理"
+  },
+  "home": {
+    "title": "智能冷藏柜 · 随心享美味",
+    "description": "全自动微波加热，60秒即享热腾腾的精致简餐。",
+    "processTitle": "取餐流程",
+    "processDesc": "简单三步，美味即刻呈现。",
+    "featuredTitle": "今日主打",
+    "featuredDesc": "大厨精选，每日新鲜送达。"
+  }
+}
