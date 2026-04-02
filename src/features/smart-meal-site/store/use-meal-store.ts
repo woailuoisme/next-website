@@ -3,7 +3,7 @@ import { createJSONStorage, persist } from "zustand/middleware";
 import { INITIAL_CONTENT } from "../content/data";
 import type { MenuEditSnapshot, ThemeMode } from "../types";
 
-interface VendingState {
+interface MealSiteState {
   themeMode: ThemeMode;
   contentOverrides: MenuEditSnapshot;
 
@@ -13,7 +13,7 @@ interface VendingState {
   resetContent: () => void;
 }
 
-export const useVendingStore = create<VendingState>()(
+export const useMealStore = create<MealSiteState>()(
   persist(
     (set) => ({
       themeMode: "light",
@@ -31,18 +31,18 @@ export const useVendingStore = create<VendingState>()(
       resetContent: () => set({ contentOverrides: INITIAL_CONTENT }),
     }),
     {
-      name: "vending-storage",
+      name: "smart-meal-storage",
       storage: createJSONStorage(() => localStorage),
     },
   ),
 );
 
 // Helper selectors
-export const useThemeMode = () => useVendingStore((state) => state.themeMode);
+export const useThemeMode = () => useMealStore((state) => state.themeMode);
 export const useContentOverrides = () =>
-  useVendingStore((state) => state.contentOverrides);
-export const useVendingActions = () => {
+  useMealStore((state) => state.contentOverrides);
+export const useMealSiteActions = () => {
   const { setThemeMode, toggleTheme, updateContent, resetContent } =
-    useVendingStore();
+    useMealStore();
   return { setThemeMode, toggleTheme, updateContent, resetContent };
 };

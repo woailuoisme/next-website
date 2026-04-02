@@ -52,8 +52,8 @@ export function StoryView() {
             }
             description={
               locale === "zh"
-                ? "在这个快节奏的时代，我们相信品质从未由于快捷而妥协。Smart Vending 致力于让每个人都能在60秒内享受到热腾腾、健康且精致的美味简餐。"
-                : "In this fast-paced era, we believe quality shouldn't be compromised for speed. Smart Vending brings you hot, healthy meals in just 60 seconds."
+                ? "在这个快节奏的时代，我们相信品质从未由于快捷而妥协。Smart MealSite 致力于让每个人都能在60秒内享受到热腾腾、健康且精致的美味简餐。"
+                : "In this fast-paced era, we believe quality shouldn't be compromised for speed. Smart MealSite brings you hot, healthy meals in just 60 seconds."
             }
             className="mb-0"
           />
@@ -148,12 +148,12 @@ export function StoryView() {
         <div className="container mx-auto px-6 text-center max-w-4xl">
           <h2 className="text-3xl md:text-5xl font-bold mb-8">
             {locale === "zh"
-              ? "寻找您身边的 Smart Vending"
-              : "Find Smart Vending Near You"}
+              ? "寻找您身边的 Smart MealSite"
+              : "Find Smart MealSite Near You"}
           </h2>
           <p className="text-lg text-muted-foreground mb-12">
             {locale === "zh"
-              ? "我们正在快速扩张。从写字楼到居民区，Smart Vending 就在您的楼下，为您守候每一份温暖。"
+              ? "我们正在快速扩张。从写字楼到居民区，Smart MealSite 就在您的楼下，为您守候每一份温暖。"
               : "We are expanding fast. From offices to residential areas, the next great meal is just around the corner."}
           </p>
           <div className="p-12 rounded-[3.5rem] bg-muted border border-border/40 flex flex-col sm:flex-row items-center justify-center gap-12 shadow-inner">

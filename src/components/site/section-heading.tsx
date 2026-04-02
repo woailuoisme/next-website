@@ -1,3 +1,4 @@
+import Balancer from "react-wrap-balancer";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
@@ -21,10 +22,10 @@ export function SectionHeading({
         {eyebrow}
       </Badge>
       <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-        {title}
+        <Balancer>{title}</Balancer>
       </h2>
       <p className="max-w-3xl text-sm leading-7 text-muted-foreground sm:text-base">
-        {description}
+        <Balancer>{description}</Balancer>
       </p>
     </div>
   );

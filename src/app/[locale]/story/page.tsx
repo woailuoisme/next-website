@@ -1,6 +1,5 @@
+import { StoryView } from "@\/features\/smart-meal-site/views/story-view";
 import type { Metadata } from "next";
-
-import { StoryView } from "@/features/smart-vending/views/story-view";
 
 export const metadata: Metadata = {
   title: "品牌故事",

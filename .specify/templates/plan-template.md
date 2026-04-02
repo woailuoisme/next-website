@@ -31,16 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- Server Components are the default; any `"use client"` boundary must be
-  justified by actual browser-state or browser-API needs.
-- Semantic HTML, keyboard navigation, focus states, and contrast must be
-  reviewed for any UI-facing change.
-- Existing shadcn/ui, Radix, `cn`, and `src/lib` helpers should be reused before
-  introducing new abstractions.
-- Route, layout, metadata, caching, and image changes must show a measurable
-  user or performance benefit.
-- `pnpm lint`, `pnpm format`, and `pnpm build` must be planned for behavior or
-  UI changes before the work is considered complete.
+[Gates determined based on constitution file]
 
 ## Project Structure
 

@@ -181,7 +181,7 @@ export const brandContent: BrandContent = {
   },
   heroNote: {
     zh: "这是一款智能冷藏盒饭售卖机的产品体验展示网站。",
-    en: "A showcase website for our Smart Refrigerated Bento Vending Machine.",
+    en: "A showcase website for our Smart Refrigerated Bento Smart Meal Machine.",
   },
 };
 

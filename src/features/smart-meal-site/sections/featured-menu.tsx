@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/site/section-heading";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/routing";
 import { ProductCard } from "../components/product-card";
-import { useContentOverrides } from "../store/use-vending-store";
+import { useContentOverrides } from "../store/use-meal-store";
 
 export function FeaturedMenu() {
   const t_intl = useTranslations("home");
@@ -19,7 +19,7 @@ export function FeaturedMenu() {
     .slice(0, 3);
 
   return (
-    <section className="py-24 bg-muted/20">
+    <section className="relative py-24 bg-muted/20">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <SectionHeading

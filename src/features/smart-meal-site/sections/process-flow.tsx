@@ -46,7 +46,7 @@ export function ProcessFlow() {
   ];
 
   return (
-    <section className="py-24 container mx-auto px-6 flex flex-col gap-16">
+    <section className="relative py-24 container mx-auto px-6 flex flex-col gap-16">
       <div className="flex flex-col gap-4 text-center items-center">
         <SectionHeading
           eyebrow={locale === "zh" ? "取餐流程" : "How it Works"}

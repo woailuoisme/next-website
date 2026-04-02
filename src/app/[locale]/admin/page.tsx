@@ -1,6 +1,5 @@
+import { AdminView } from "@\/features\/smart-meal-site/views/admin-view";
 import type { Metadata } from "next";
-
-import { AdminView } from "@/features/smart-vending/views/admin-view";
 
 export const metadata: Metadata = {
   title: "运营台",
