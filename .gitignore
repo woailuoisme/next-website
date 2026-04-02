@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# cloudflare & opennext
+/.open-next/
+/.wrangler/
+cloudflare-env.d.ts
+
+# tooling
+.biome/
+.gemini/
+
+# local env files
+.env*.local
+.env.local

@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "smart-meal-site",
+  // OpenNext 生成的 Worker 入口，包含 Next.js SSR 运行时逻辑
+  "main": ".open-next/worker.js",
+  // Cloudflare 平台功能版本控制
+  "compatibility_date": "2026-04-02",
+  // 必须开启 nodejs_compat，以便 Next.js 使用 Node.js 标准库（如 async_hooks, buffer 等）
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  // 静态资源配置：Cloudflare Workers with Assets 模式
+  // directory 指向 OpenNext 处理后的静态文件目录
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+}
