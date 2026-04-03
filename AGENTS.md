@@ -94,15 +94,36 @@ features/<page>/
 - 以项目本地文档为准，优先于训练记忆。
 - 保持与现有代码风格一致，避免过度抽象。
 
-## 技能调用指引（Skills）
+### 技能调用指引 (Skills)
+
+#### 核心开发 (Core Development)
 
 | 场景 | 调用技能 |
 | --- | --- |
 | App Router、Server Actions、路由、缓存、部署 | `vercel:nextjs` |
 | React 组件、Hooks、性能、可访问性 | `vercel:react-best-practices` |
+| 代码分析、重构与模式匹配 | `ast-grep` |
+
+#### UI 与设计 (UI & Design)
+
+| 场景 | 调用技能 |
+| --- | --- |
 | shadcn/ui 组件安装、升级、组合 | `shadcn` |
-| UI/UX 与可访问性审查 | `web-design-guidelines` |
+| UI/UX 设计与前端工程化 | `frontend-design` |
+| 视觉设计、色彩理论、响应式优化 | `web-design-guidelines` |
+| 主题定制、色彩系统与 Token 生成 | `theme-factory` |
 | Tailwind CSS v4 配置与设计系统 | `tailwind-patterns` |
+
+#### 运营与内容 (Content & Marketing)
+
+| 场景 | 调用技能 |
+| --- | --- |
+| 营销文案、品牌语调、内容策略 | `copywriting` |
+| 品牌识别、Logo 应用及视觉准则 | `brand-guidelines` |
+| 文本润色、拼写检查与表达优化 | `copy-editing` |
+| 落地页转化率优化 (CRO) | `page-cro` |
+| 产品营销上下文与市场定位 | `product-marketing-context` |
+| SEO 诊断与搜索引擎优化 | `seo-audit` |
 
 > 修改上述领域的代码前，**必须先读取对应的 SKILL.md**，按照其文档、CLI 和验证流程执行。
 

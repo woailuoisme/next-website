@@ -1,5 +1,11 @@
 # Smart Meal — 智慧餐饮冷藏售卖机官方网站
 
+<!-- README-I18N:START -->
+
+**汉语** | [English](./README.en.md)
+
+<!-- README-I18N:END -->
+
 基于 Next.js 16 (App Router)、React 19 和 Tailwind CSS v4 构建的高性能、极简视觉风格展示网站。集成智能指令菜单、全流程国际化支持及现代动画交互。
 
 ## 🚀 核心特性
