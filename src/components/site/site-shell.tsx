@@ -33,6 +33,7 @@ import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import { useMealStore } from "@/shared/store/use-meal-store";
 import type { ThemeMode } from "@/shared/types";
+import { CommandMenu } from "./command-menu";
 
 function applyTheme(theme: ThemeMode) {
   const root = document.documentElement;
@@ -138,6 +139,10 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               </Link>
             ))}
           </nav>
+
+          <div className="hidden lg:flex items-center">
+            <CommandMenu />
+          </div>
 
           {/* Actions */}
           <div className="flex items-center gap-2">

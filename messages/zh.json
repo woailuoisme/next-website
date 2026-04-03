@@ -104,5 +104,21 @@
     "copyright": "© 2026 Smart Vending Solutions. 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款"
+  },
+  "command": {
+    "placeholder": "搜索或执行命令...",
+    "empty": "未找到相关结果",
+    "suggestions": "建议",
+    "pages": "页面",
+    "theme": "主题",
+    "actions": "操作",
+    "light": "浅色模式",
+    "dark": "深色模式",
+    "system": "跟随系统",
+    "search": "搜索...",
+    "home": "首页",
+    "menu": "浏览菜单",
+    "story": "关于我们",
+    "faq": "常见问题"
   }
 }

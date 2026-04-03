@@ -104,5 +104,21 @@
     "copyright": "© 2026 Smart Vending Solutions. All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
+  },
+  "command": {
+    "placeholder": "Type a command or search...",
+    "empty": "No results found.",
+    "suggestions": "Suggestions",
+    "pages": "Pages",
+    "theme": "Theme",
+    "actions": "Actions",
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "system": "System",
+    "search": "Search...",
+    "home": "Home",
+    "menu": "Our Menu",
+    "story": "Our Story",
+    "faq": "FAQ"
   }
 }
