@@ -1,5 +1,5 @@
-import { HomeView } from "@\/features\/smart-meal-site/views/home-view";
 import type { Metadata } from "next";
+import { HomeView } from "@/features/home/home-view";
 
 export const metadata: Metadata = {
   title: "首页",

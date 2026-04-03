@@ -1,5 +1,5 @@
-import { MenuView } from "@\/features\/smart-meal-site/views/menu-view";
 import type { Metadata } from "next";
+import { MenuView } from "@/features/menu/menu-view";
 
 export const metadata: Metadata = {
   title: "菜单",

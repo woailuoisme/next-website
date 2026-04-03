@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
-import { INITIAL_CONTENT } from "../content/data";
-import type { MenuEditSnapshot, ThemeMode } from "../types";
+import { INITIAL_CONTENT } from "@/shared/content/data";
+import type { MenuEditSnapshot, ThemeMode } from "@/shared/types";
 
 interface MealSiteState {
   themeMode: ThemeMode;

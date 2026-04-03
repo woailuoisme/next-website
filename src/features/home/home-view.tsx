@@ -1,7 +1,7 @@
-import { FeaturedMenu } from "../sections/featured-menu";
-import { HomeHero } from "../sections/home-hero";
-import { ProcessSteps } from "../sections/process-steps";
-import { ProductCarousel } from "../sections/product-carousel";
+import { HomeHero } from "@/features/home/components/home-hero";
+import { ProcessSteps } from "@/features/home/components/process-steps";
+import { FeaturedMenu } from "@/features/menu/components/featured-menu";
+import { ProductCarousel } from "@/features/menu/components/product-carousel";
 
 export function HomeView() {
   return (

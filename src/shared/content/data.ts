@@ -5,7 +5,7 @@ import type {
   MenuEditSnapshot,
   MenuItem,
   Recommendation,
-} from "../types";
+} from "@/shared/types";
 
 export const categories: MenuCategory[] = [
   {

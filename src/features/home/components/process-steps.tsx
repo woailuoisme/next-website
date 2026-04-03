@@ -2,48 +2,36 @@
 
 import { CreditCard, Microwave, QrCode, UtensilsCrossed } from "lucide-react";
 import { motion } from "motion/react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { SectionHeading } from "@/components/site/section-heading";
 
 export function ProcessSteps() {
-  const t_intl = useTranslations("home");
-  const locale = useLocale();
+  const t = useTranslations("home");
+  const ts = useTranslations("home.steps");
 
   const steps = [
     {
       icon: <QrCode className="h-10 w-10 text-emerald-500" />,
-      title: locale === "zh" ? "扫码/选餐" : "Scan & Select",
-      description:
-        locale === "zh"
-          ? "移动端扫码即刻预览当前售卖机内所有餐品与配料实时详情。"
-          : "Scan the QR code to preview real-time inventory and ingredients on your phone.",
+      title: ts("step1Title"),
+      description: ts("step1Desc"),
       accent: "emerald",
     },
     {
       icon: <CreditCard className="h-10 w-10 text-sky-500" />,
-      title: locale === "zh" ? "极速支付" : "Express Pay",
-      description:
-        locale === "zh"
-          ? "支持微信/支付宝一键支付，确认订单后系统将自动开始加热流程。"
-          : "Secure checkout via WeChat or Alipay. System starts heating automatically.",
+      title: ts("step2Title"),
+      description: ts("step2Desc"),
       accent: "sky",
     },
     {
       icon: <Microwave className="h-10 w-10 text-emerald-500" />,
-      title: locale === "zh" ? "全自动加热" : "Auto-Heating",
-      description:
-        locale === "zh"
-          ? "内置工业级微波磁控管，只需等待60秒，餐品即可达到完美适口温度。"
-          : "Built-in industrial microwave heaters. Wait just 60s for the perfect temperature.",
+      title: ts("step3Title"),
+      description: ts("step3Desc"),
       accent: "emerald",
     },
     {
       icon: <UtensilsCrossed className="h-10 w-10 text-sky-500" />,
-      title: locale === "zh" ? "开门取餐" : "Grab & Go",
-      description:
-        locale === "zh"
-          ? "格口自动弹开，取出您的美味热餐，开启元气满满的一天。"
-          : "The door opens automatically. Grab your hot meal and enjoy your day.",
+      title: ts("step4Title"),
+      description: ts("step4Desc"),
       accent: "sky",
     },
   ];
@@ -56,9 +44,9 @@ export function ProcessSteps() {
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-24 flex flex-col items-center">
           <SectionHeading
-            eyebrow={locale === "zh" ? "服务流程" : "Service Flow"}
-            title={t_intl("processTitle")}
-            description={t_intl("processDesc")}
+            eyebrow={ts("eyebrow")}
+            title={t("processTitle")}
+            description={t("processDesc")}
             className="items-center text-center max-w-3xl"
           />
         </div>

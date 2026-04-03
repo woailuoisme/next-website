@@ -1,7 +1,7 @@
 import { useLocale } from "next-intl";
 import { useMemo, useState } from "react";
-import { useMealStore } from "../store/use-meal-store";
-import type { MenuItem } from "../types";
+import { useMealStore } from "@/shared/store/use-meal-store";
+import type { MenuItem } from "@/shared/types";
 
 export function useMenuFilters() {
   const locale = useLocale();

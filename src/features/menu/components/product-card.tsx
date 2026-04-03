@@ -6,7 +6,7 @@ import { useLocale } from "next-intl";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import type { MenuItem } from "../types";
+import type { MenuItem } from "@/shared/types";
 
 interface ProductCardProps {
   item: MenuItem;

@@ -7,13 +7,14 @@ import { useRef } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/routing";
-import { t } from "../content/i18n";
-import { useContentOverrides } from "../store/use-meal-store";
-import type { Locale } from "../types";
+import { t } from "@/shared/content/i18n";
+import { useContentOverrides } from "@/shared/store/use-meal-store";
+import type { Locale } from "@/shared/types";
 
 export function HomeHero() {
-  const t_intl = useTranslations("home");
+  const t_home = useTranslations("home");
   const t_common = useTranslations("common");
+  const t_feat = useTranslations("home.features");
   const locale = useLocale();
   const { brand } = useContentOverrides();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -25,6 +26,27 @@ export function HomeHero() {
 
   const y = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
   const opacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
+
+  const features = [
+    {
+      icon: <Zap className="h-7 w-7 text-emerald-500" />,
+      title: t_feat("instant.title"),
+      desc: t_feat("instant.desc"),
+      accent: "emerald",
+    },
+    {
+      icon: <Sparkles className="h-7 w-7 text-sky-500" />,
+      title: t_feat("fresh.title"),
+      desc: t_feat("fresh.desc"),
+      accent: "sky",
+    },
+    {
+      icon: <ArrowRight className="h-7 w-7 text-emerald-500" />,
+      title: t_feat("hours.title"),
+      desc: t_feat("hours.desc"),
+      accent: "indigo",
+    },
+  ];
 
   return (
     <section
@@ -50,9 +72,7 @@ export function HomeHero() {
               className="mb-8 rounded-full py-2 px-5 bg-white/5 backdrop-blur-md border-white/10 text-emerald-600 dark:text-emerald-400 font-bold tracking-wide shadow-sm"
             >
               <Sparkles className="mr-2 h-4 w-4 animate-spin-slow" />
-              {locale === "zh"
-                ? "科技驱动的美食革命"
-                : "AI-Powered Dining Revolution"}
+              {t_home("badge")}
             </Badge>
           </motion.div>
 
@@ -63,7 +83,7 @@ export function HomeHero() {
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
           >
             <span className="block text-foreground drop-shadow-sm">
-              {t_intl("title")}
+              {t_home("title")}
             </span>
             <span className="block bg-clip-text text-transparent bg-linear-to-r from-emerald-600 via-emerald-400 to-sky-600 dark:from-emerald-300 dark:via-emerald-400 dark:to-sky-400 pb-2">
               {t(brand.headline, locale as Locale)}
@@ -76,7 +96,7 @@ export function HomeHero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
-            {t_intl("description")}
+            {t_home("description")}
           </motion.p>
 
           <motion.div
@@ -114,35 +134,7 @@ export function HomeHero() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
           >
-            {[
-              {
-                icon: <Zap className="h-7 w-7 text-emerald-500" />,
-                title: locale === "zh" ? "60s 即刻上餐" : "60s Instant Heat",
-                desc:
-                  locale === "zh"
-                    ? "全自动微波精准温控，锁住水分与真味"
-                    : "Precision temperature control for perfect taste",
-                accent: "emerald",
-              },
-              {
-                icon: <Sparkles className="h-7 w-7 text-sky-500" />,
-                title: locale === "zh" ? "每日新鲜到柜" : "Daily Freshness",
-                desc:
-                  locale === "zh"
-                    ? "严选当季食材，全程冷链，每日凌晨配送"
-                    : "Seasonal selection, cold chain delivery daily",
-                accent: "sky",
-              },
-              {
-                icon: <ArrowRight className="h-7 w-7 text-emerald-500" />,
-                title: locale === "zh" ? "24/7 开放营业" : "Open 24/7",
-                desc:
-                  locale === "zh"
-                    ? "无人零售体验，城市中永不打烊的深夜食堂"
-                    : "Unmanned, automated, your midnight kitchen",
-                accent: "indigo",
-              },
-            ].map((item) => (
+            {features.map((item) => (
               <motion.div
                 key={item.title}
                 whileHover={{ y: -5, transition: { duration: 0.2 } }}

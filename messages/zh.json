@@ -18,9 +18,91 @@
   "home": {
     "title": "智能冷藏柜 · 随心享美味",
     "description": "全自动微波加热，60秒即享热腾腾的精致简餐。",
+    "badge": "科技驱动的美食革命",
     "processTitle": "取餐流程",
     "processDesc": "简单三步，美味即刻呈现。",
     "featuredTitle": "今日主打",
-    "featuredDesc": "大厨精选，每日新鲜送达。"
+    "featuredDesc": "大厨精选，每日新鲜送达。",
+    "flow": {
+      "eyebrow": "取餐流程",
+      "title": "简单四步，热餐即刻享用",
+      "description": "从云端订单到舌尖美味，全流程智能管控。",
+      "step1Title": "手机下单",
+      "step1Desc": "小程序提前选购，口味、主食随心选",
+      "step2Title": "凭码取餐",
+      "step2Desc": "凭取餐码，到任意终端扫码即取",
+      "step3Title": "自动加热",
+      "step3Desc": "商用微波 60s 极速复热，锁住新鲜",
+      "step4Title": "新鲜享用",
+      "step4Desc": "即刻开启热气腾腾的美味盛宴"
+    },
+    "steps": {
+      "eyebrow": "服务流程",
+      "step1Title": "扫码/选餐",
+      "step1Desc": "移动端扫码即刻预览当前售卖机内所有餐品与配料实时详情。",
+      "step2Title": "极速支付",
+      "step2Desc": "支持微信/支付宝一键支付，确认订单后系统将自动开始加热流程。",
+      "step3Title": "全自动加热",
+      "step3Desc": "内置工业级微波磁控管，只需等待60秒，餐品即可达到完美适口温度。",
+      "step4Title": "开门取餐",
+      "step4Desc": "格口自动弹开，取出您的美味热餐，开启元气满满的一天。"
+    },
+    "features": {
+      "instant": {
+        "title": "60s 即刻上餐",
+        "desc": "全自动微波精准温控，锁住水分与真味"
+      },
+      "fresh": {
+        "title": "每日新鲜到柜",
+        "desc": "严选当季食材，全程冷链，每日凌晨配送"
+      },
+      "hours": {
+        "title": "24/7 开放营业",
+        "desc": "无人零售体验，城市中永不打烊的深夜食堂"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "登录",
+    "signUp": "注册",
+    "signin": {
+      "title": "欢迎回来",
+      "description": "登录您的智慧餐饮会员账号，随时随地享受专属优惠。",
+      "email": "手机号 / 邮箱",
+      "password": "密码",
+      "forgot": "忘记密码？",
+      "submit": "登 录",
+      "noAccount": "还没有账号？",
+      "signup": "立即注册",
+      "or": "或",
+      "guest": "游客模式浏览",
+      "emailRequired": "请输入手机号或邮箱",
+      "passwordRequired": "请输入密码"
+    },
+    "signup": {
+      "title": "创建您的账号",
+      "description": "成为智慧餐饮会员，解锁专属优惠、积分与个性化推荐。",
+      "name": "您的姓名",
+      "email": "手机号 / 邮箱",
+      "password": "设置密码（至少 8 位）",
+      "submit": "创建账号",
+      "hasAccount": "已有账号？",
+      "signin": "立即登录",
+      "terms": "注册即代表您同意我们的",
+      "termsLink": "服务条款",
+      "and": "与",
+      "privacy": "隐私政策",
+      "nameRequired": "姓名至少需要 2 个字符",
+      "emailRequired": "请输入手机号或邮箱",
+      "passwordRequired": "密码至少需要 8 个字符"
+    }
+  },
+  "footer": {
+    "tagline": "利用智能温控与自动化技术，为您提供全天候的高品质精致简餐。每一份餐点都经过精心研发，确保口感与营养的完美平衡。",
+    "quickLinks": "快速导航",
+    "followUs": "关注我们",
+    "copyright": "© 2026 Smart Vending Solutions. 保留所有权利。",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
   }
 }

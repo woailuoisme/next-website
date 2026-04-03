@@ -18,9 +18,91 @@
   "home": {
     "title": "Smart Dining, Fresh & Ready",
     "description": "Auto-microwave heating. Enjoy premium meals in 60 seconds.",
+    "badge": "AI-Powered Dining Revolution",
     "processTitle": "How it works",
     "processDesc": "Three simple steps to your hot meal.",
     "featuredTitle": "Daily Specials",
-    "featuredDesc": "Chef-selected ingredients, delivered fresh daily."
+    "featuredDesc": "Chef-selected ingredients, delivered fresh daily.",
+    "flow": {
+      "eyebrow": "How it Works",
+      "title": "4 steps to a fresh hot meal.",
+      "description": "Smart control from cloud order to the first bite.",
+      "step1Title": "Order on Phone",
+      "step1Desc": "Pre-order via mini-program with choice of taste and sides.",
+      "step2Title": "Scan to Pickup",
+      "step2Desc": "Use your code to pick up at any smart terminal.",
+      "step3Title": "Auto-Heating",
+      "step3Desc": "Commercial microwave heats in 60s, locking in freshness.",
+      "step4Title": "Enjoy Fresh",
+      "step4Desc": "Immediately enjoy a steaming hot, delicious feast."
+    },
+    "steps": {
+      "eyebrow": "Service Flow",
+      "step1Title": "Scan & Select",
+      "step1Desc": "Scan the QR code to preview real-time inventory and ingredients on your phone.",
+      "step2Title": "Express Pay",
+      "step2Desc": "Secure checkout via WeChat or Alipay. System starts heating automatically.",
+      "step3Title": "Auto-Heating",
+      "step3Desc": "Built-in industrial microwave heaters. Wait just 60s for the perfect temperature.",
+      "step4Title": "Grab & Go",
+      "step4Desc": "The door opens automatically. Grab your hot meal and enjoy your day."
+    },
+    "features": {
+      "instant": {
+        "title": "60s Instant Heat",
+        "desc": "Precision temperature control for perfect taste"
+      },
+      "fresh": {
+        "title": "Daily Freshness",
+        "desc": "Seasonal selection, cold chain delivery daily"
+      },
+      "hours": {
+        "title": "Open 24/7",
+        "desc": "Unmanned, automated, your midnight kitchen"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signin": {
+      "title": "Welcome Back",
+      "description": "Sign in to your Smart Meal account and enjoy exclusive member benefits.",
+      "email": "Phone / Email",
+      "password": "Password",
+      "forgot": "Forgot password?",
+      "submit": "Sign In",
+      "noAccount": "No account yet?",
+      "signup": "Sign Up",
+      "or": "Or",
+      "guest": "Continue as guest",
+      "emailRequired": "Please enter your phone or email",
+      "passwordRequired": "Please enter your password"
+    },
+    "signup": {
+      "title": "Create Your Account",
+      "description": "Join Smart Meal to unlock exclusive offers, loyalty points, and personalized picks.",
+      "name": "Your Name",
+      "email": "Phone / Email",
+      "password": "Password (at least 8 chars)",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "signin": "Sign In",
+      "terms": "By signing up, you agree to our",
+      "termsLink": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "nameRequired": "Name must be at least 2 characters",
+      "emailRequired": "Please enter your phone or email",
+      "passwordRequired": "Password must be at least 8 characters"
+    }
+  },
+  "footer": {
+    "tagline": "Experience premium dining with smart temperature control and automated technology. Available 24/7, crafted for taste and nutrition.",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "copyright": "© 2026 Smart Vending Solutions. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
   }
 }

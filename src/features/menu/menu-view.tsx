@@ -5,9 +5,9 @@ import { AnimatePresence, motion } from "motion/react";
 import { SectionHeading } from "@/components/site/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ProductCard } from "@/features/menu/components/product-card";
+import { useMenuFilters } from "@/features/menu/hooks/use-menu-filters";
 import { cn } from "@/lib/utils";
-import { ProductCard } from "../components/product-card";
-import { useMenuFilters } from "../hooks/use-menu-filters";
 
 const CATEGORIES = [
   { id: "all", label: { zh: "全部", en: "All" } },

@@ -1,5 +1,5 @@
-import { FaqView } from "@\/features\/smart-meal-site/views/faq-view";
 import type { Metadata } from "next";
+import { FaqView } from "@/features/faq/faq-view";
 
 export const metadata: Metadata = {
   title: "FAQ | 智能自动售餐机官网",

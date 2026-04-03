@@ -4,9 +4,9 @@ import { ArrowRight, Flame } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { SectionHeading } from "@/components/site/section-heading";
 import { Button } from "@/components/ui/button";
+import { ProductCard } from "@/features/menu/components/product-card";
 import { Link } from "@/i18n/routing";
-import { ProductCard } from "../components/product-card";
-import { useContentOverrides } from "../store/use-meal-store";
+import { useContentOverrides } from "@/shared/store/use-meal-store";
 
 export function FeaturedMenu() {
   const t_intl = useTranslations("home");

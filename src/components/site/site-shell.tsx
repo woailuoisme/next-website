@@ -28,11 +28,11 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import { AuthDialog } from "@/features/smart-meal-site/components/auth-dialogs";
-import { useMealStore } from "@/features/smart-meal-site/store/use-meal-store";
-import type { ThemeMode } from "@/features/smart-meal-site/types";
+import { AuthDialog } from "@/features/auth/auth-dialogs";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
+import { useMealStore } from "@/shared/store/use-meal-store";
+import type { ThemeMode } from "@/shared/types";
 
 function applyTheme(theme: ThemeMode) {
   const root = document.documentElement;
@@ -45,7 +45,9 @@ function applyTheme(theme: ThemeMode) {
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const t = useTranslations("nav");
-  const locale = useLocale() as "zh" | "en";
+  const tAuth = useTranslations("auth");
+  const tFooter = useTranslations("footer");
+  const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
 
@@ -82,11 +84,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
   const handleLocaleChange = (nextLocale: string) => {
     router.replace(pathname, { locale: nextLocale });
-  };
-
-  const authLabels = {
-    signin: { zh: "登录", en: "Sign In" },
-    signup: { zh: "注册", en: "Sign Up" },
   };
 
   return (
@@ -196,7 +193,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               className="hidden sm:flex rounded-full text-sm font-bold hover:bg-muted/60 transition-all"
             >
               <LogIn size={14} className="mr-1.5" />
-              {authLabels.signin[locale]}
+              {tAuth("signIn")}
             </Button>
             <Button
               size="sm"
@@ -204,7 +201,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               className="hidden sm:flex rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-500/20 transition-all"
             >
               <UserPlus size={14} className="mr-1.5" />
-              {authLabels.signup[locale]}
+              {tAuth("signUp")}
             </Button>
 
             {/* Mobile Menu */}
@@ -257,14 +254,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                       onClick={() => openAuth("signin")}
                     >
                       <LogIn size={16} className="mr-2" />
-                      {authLabels.signin[locale]}
+                      {tAuth("signIn")}
                     </Button>
                     <Button
                       className="w-full rounded-2xl bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-500/20 font-bold"
                       onClick={() => openAuth("signup")}
                     >
                       <UserPlus size={16} className="mr-2" />
-                      {authLabels.signup[locale]}
+                      {tAuth("signUp")}
                     </Button>
                   </div>
                 </div>
@@ -290,14 +287,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                   <span>SMART VENDING</span>
                 </div>
                 <p className="text-muted-foreground max-w-md leading-relaxed">
-                  {locale === "zh"
-                    ? "利用智能温控与自动化技术，为您提供全天候的高品质精致简餐。每一份餐点都经过精心研发，确保口感与营养的完美平衡。"
-                    : "Experience premium dining with smart temperature control and automated technology. Available 24/7, crafted for taste and nutrition."}
+                  {tFooter("tagline")}
                 </p>
               </div>
               <div className="flex flex-col gap-4">
                 <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground">
-                  Quick Links
+                  {tFooter("quickLinks")}
                 </h4>
                 <nav className="flex flex-col gap-2">
                   {navLinks.map((link) => (
@@ -313,7 +308,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               </div>
               <div className="flex flex-col gap-4">
                 <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground">
-                  Follow Us
+                  {tFooter("followUs")}
                 </h4>
                 <div className="flex gap-4">
                   <div className="h-10 w-10 rounded-full bg-background border border-border/60 flex items-center justify-center hover:border-emerald-500 hover:text-emerald-500 cursor-pointer transition-all">
@@ -326,10 +321,10 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               </div>
             </div>
             <div className="mt-12 pt-8 border-t border-border/40 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-              <p>© 2026 Smart Vending Solutions. All rights reserved.</p>
+              <p>{tFooter("copyright")}</p>
               <div className="flex gap-6">
-                <span>Privacy Policy</span>
-                <span>Terms of Service</span>
+                <span>{tFooter("privacy")}</span>
+                <span>{tFooter("terms")}</span>
               </div>
             </div>
           </div>
