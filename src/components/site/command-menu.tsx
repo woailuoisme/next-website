@@ -9,7 +9,7 @@ import {
   Sun,
   Utensils,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import * as React from "react";
 import {
   CommandDialog,
@@ -19,7 +19,6 @@ import {
   CommandItem,
   CommandList,
   CommandSeparator,
-  CommandShortcut,
 } from "@/components/ui/command";
 import { useRouter } from "@/i18n/routing";
 import { useMealStore } from "@/shared/store/use-meal-store";
@@ -28,8 +27,28 @@ export function CommandMenu() {
   const [open, setOpen] = React.useState(false);
   const t = useTranslations("command");
   const router = useRouter();
+  const locale = useLocale();
   const themeMode = useMealStore((state) => state.themeMode);
   const setThemeMode = useMealStore((state) => state.setThemeMode);
+  const contentOverrides = useMealStore((state) => state.contentOverrides);
+  const menu = contentOverrides?.menu || [];
+
+  const [search, setSearch] = React.useState("");
+
+  const filteredProducts = React.useMemo(() => {
+    if (!search.trim()) return [];
+    return menu
+      .filter((item) => {
+        const nameMatch = (item.name.zh + item.name.en)
+          .toLowerCase()
+          .includes(search.toLowerCase());
+        const descMatch = (item.description.zh + item.description.en)
+          .toLowerCase()
+          .includes(search.toLowerCase());
+        return nameMatch || descMatch;
+      })
+      .slice(0, 5);
+  }, [menu, search]);
 
   React.useEffect(() => {
     const down = (e: KeyboardEvent) => {
@@ -68,9 +87,36 @@ export function CommandMenu() {
       </button>
 
       <CommandDialog open={open} onOpenChange={setOpen}>
-        <CommandInput placeholder={t("placeholder")} />
+        <CommandInput
+          placeholder={t("placeholder")}
+          value={search}
+          onValueChange={setSearch}
+        />
         <CommandList className="max-h-[350px] overflow-y-auto scrollbar-thin">
           <CommandEmpty>{t("empty")}</CommandEmpty>
+
+          {filteredProducts.length > 0 && (
+            <CommandGroup heading={t("products")}>
+              {filteredProducts.map((item) => (
+                <CommandItem
+                  key={item.id}
+                  onSelect={() =>
+                    runCommand(() => router.push(`/menu?search=${item.id}`))
+                  }
+                  className="rounded-xl mx-2 cursor-pointer flex items-center justify-between"
+                >
+                  <div className="flex items-center">
+                    <Utensils className="mr-2 h-4 w-4 text-emerald-500" />
+                    <span>{locale === "zh" ? item.name.zh : item.name.en}</span>
+                  </div>
+                  <span className="text-xs text-muted-foreground">
+                    ¥{item.price}
+                  </span>
+                </CommandItem>
+              ))}
+            </CommandGroup>
+          )}
+
           <CommandGroup heading={t("pages")}>
             <CommandItem
               onSelect={() => runCommand(() => router.push("/"))}
@@ -110,7 +156,10 @@ export function CommandMenu() {
               <Sun className="mr-2 h-4 w-4" />
               <span>{t("light")}</span>
               {themeMode === "light" && (
-                <CommandShortcut>Active</CommandShortcut>
+                <div className="ml-auto flex items-center gap-1.5 text-[10px] font-bold text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/10 shadow-[0_0_8px_rgba(16,185,129,0.15)]">
+                  <div className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  ACTIVE
+                </div>
               )}
             </CommandItem>
             <CommandItem
@@ -120,7 +169,10 @@ export function CommandMenu() {
               <Moon className="mr-2 h-4 w-4" />
               <span>{t("dark")}</span>
               {themeMode === "dark" && (
-                <CommandShortcut>Active</CommandShortcut>
+                <div className="ml-auto flex items-center gap-1.5 text-[10px] font-bold text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/10 shadow-[0_0_8px_rgba(16,185,129,0.15)]">
+                  <div className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  ACTIVE
+                </div>
               )}
             </CommandItem>
           </CommandGroup>
